@@ -4,12 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="QCgrczL6jHnnPtsyc7969SieWoqTlQI-iGFrB8sjOHs" />
-<title>SPAR — 格闘技の練習相手マッチングアプリ</title>
-<meta name="description" content="体重・種目・エリアで、格闘技の練習相手が見つかるアプリ。相手の評価が見えるから、はじめての相手でも安心。今はすべての機能を無料で使えます。">
+<title>SPAR — 格闘技の練習相手探しとチーム管理のアプリ</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<meta name="description" content="体重・種目・エリアで、格闘技の練習相手が見つかるアプリ。相手の評価が見えるから、はじめての相手でも安心。チームの出欠・お知らせ・月謝の記録もまとめられます。無料で使えます。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SPAR">
-<meta property="og:title" content="SPAR — 格闘技の練習相手マッチングアプリ">
-<meta property="og:description" content="体重・種目・エリアで、格闘技の練習相手が見つかるアプリ。今はすべての機能を無料で使えます。">
+<meta property="og:title" content="SPAR — 格闘技の練習相手探しとチーム管理のアプリ">
+<meta property="og:description" content="体重・種目・エリアで、格闘技の練習相手が見つかるアプリ。チームの出欠やお知らせもまとめられます。">
 <meta property="og:url" content="https://ichipapa.github.io/spar-lp/">
 <meta property="og:image" content="https://ichipapa.github.io/spar-lp/images/og.png">
 <meta property="og:image:width" content="1200">
@@ -224,6 +225,13 @@
     color: rgba(255,255,255,0.65);
     line-height: 1.7;
   }
+
+  /* ===== TEAM ===== */
+  .features.team { background: var(--black); }
+  .team .features-label { color: var(--muted); margin-bottom: 8px; }
+  .team-title { font-size: 30px; font-weight: 900; line-height: 1.35; text-align: center; margin-bottom: 32px; }
+  .team-title span, .team .feature-num { color: var(--orange); }
+  .team-note { max-width: 480px; margin: 24px auto 0; font-size: 13px; font-weight: 700; text-align: center; }
 
   /* ===== SCREENS ===== */
   .screens {
@@ -708,31 +716,14 @@
   <div class="hero-eyebrow">MARTIAL ARTS APP</div>
 
   <div class="app-icon">
-    <svg width="100" height="100" viewBox="0 0 680 680" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <clipPath id="roundclip">
-          <rect x="0" y="0" width="680" height="680" rx="140"/>
-        </clipPath>
-      </defs>
-      <g clip-path="url(#roundclip)">
-        <rect x="0" y="0" width="680" height="340" fill="#0f0f0f"/>
-        <rect x="0" y="340" width="680" height="340" fill="#E8593C"/>
-        <rect x="0" y="336" width="680" height="8" fill="#f0ede8"/>
-        <line x1="80" y1="0" x2="200" y2="680" stroke="#ffffff" stroke-width="1" opacity="0.06"/>
-        <line x1="200" y1="0" x2="320" y2="680" stroke="#ffffff" stroke-width="1" opacity="0.06"/>
-        <line x1="360" y1="0" x2="480" y2="680" stroke="#ffffff" stroke-width="1" opacity="0.06"/>
-        <line x1="480" y1="0" x2="600" y2="680" stroke="#ffffff" stroke-width="1" opacity="0.06"/>
-        <text x="340" y="410" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="230" font-weight="900" fill="none" stroke="#0f0f0f" stroke-width="16" letter-spacing="-5">SPAR</text>
-        <text x="340" y="410" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="230" font-weight="900" fill="#f0ede8" letter-spacing="-5">SPAR</text>
-      </g>
-    </svg>
+    <img src="icon.svg" alt="SPARのアイコン" width="100" height="100" style="display:block">
   </div>
 
   <h1 class="hero-title">格闘技の<br><span>練習相手</span>が<br>見つかる</h1>
 
   <div class="hero-rule"></div>
 
-  <p class="hero-sub">体重・種目・エリアで絞り込んで<br>ぴったりの練習相手をマッチング</p>
+  <p class="hero-sub">体重・種目・エリアで絞り込んで<br>ぴったりの練習相手をマッチング<br>チームの出欠やお知らせも、これひとつ</p>
 
   <a href="https://apps.apple.com/jp/app/spar/id6778838589" class="cta-btn">
     <svg class="cta-icon" viewBox="0 0 24 24" fill="currentColor">
@@ -796,17 +787,57 @@
   </div>
 </section>
 
+<!-- TEAM -->
+<div class="section-divider"></div>
+<section class="features team">
+  <div class="features-label">FOR TEAMS</div>
+  <h2 class="team-title">チームの練習も<br><span>これひとつ</span></h2>
+  <div class="feature-list">
+    <div class="feature-item">
+      <div class="feature-num">1</div>
+      <div class="feature-text">
+        <div class="feature-title">次の練習が、開いてすぐわかる</div>
+        <div class="feature-desc">ホームの一番上に次の練習が出ます。参加・不参加・未定を、その場で回答できます。</div>
+      </div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-num">2</div>
+      <div class="feature-text">
+        <div class="feature-title">誰が来るか、ひと目でわかる</div>
+        <div class="feature-desc">コーチは練習を登録して、出欠をまとめて確認できます。お知らせの投稿もできます。</div>
+      </div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-num">3</div>
+      <div class="feature-text">
+        <div class="feature-title">月謝も場代も、誰が払ったかわかる</div>
+        <div class="feature-desc">月謝の記録と、場代の割り勘の計算ができます。支払い状況は、本人とコーチだけが見られます。アプリ内での支払いはできません。</div>
+      </div>
+    </div>
+    <div class="feature-item">
+      <div class="feature-num">4</div>
+      <div class="feature-text">
+        <div class="feature-title">招待リンクを送るだけ</div>
+        <div class="feature-desc">アプリがないメンバーも、Web版から参加して出欠を回答できます。チーム作りや練習の登録は、iPhoneアプリで行います。</div>
+      </div>
+    </div>
+  </div>
+  <p class="team-note">チームは1つ、メンバー10人まで無料</p>
+</section>
+
 <!-- SCREENS -->
 <div class="section-divider"></div>
 <section class="screens">
   <div class="screens-label">SCREENS</div>
   <div class="screens-title">アプリの画面</div>
   <div class="screen-list">
-    <img src="images/1_home.jpg" alt="ホーム画面。近くの練習募集が種目ごとに並ぶ" width="506" height="1100" loading="lazy">
+    <img src="images/home_v3.jpg" alt="ホーム画面。近くの練習募集が種目ごとに並ぶ" width="506" height="1100" loading="lazy">
+    <img src="images/team_home.jpg" alt="チームに入っている人のホーム画面。次の練習の出欠をその場で回答できる" width="506" height="1100" loading="lazy">
+    <img src="images/team_attendance.jpg" alt="コーチの出欠画面。参加、不参加、未定、未回答の人がわかる" width="506" height="1100" loading="lazy">
+    <img src="images/team_fee.jpg" alt="コーチの月謝画面。集まった額と、支払い済み・未払いの人がわかる" width="506" height="1100" loading="lazy">
     <img src="images/2_filter.jpg" alt="絞り込み画面。レベル、自分の体重に合う練習会、現在地からの距離で絞り込める" width="506" height="1100" loading="lazy">
     <img src="images/3_detail.jpg" alt="練習会の詳細画面。日時、場所、参加費、参加状況を確認して申し込める" width="506" height="1100" loading="lazy">
     <img src="images/4_chat.jpg" alt="メッセージ画面。主催者と当日の確認ができる" width="506" height="1100" loading="lazy">
-    <img src="images/5_map.jpg" alt="地図画面。近くのジムや施設を地図で探せる" width="506" height="1100" loading="lazy">
   </div>
   <p class="screens-hint">← 横にスワイプ →</p>
 </section>
@@ -838,6 +869,17 @@
         <div class="case-title">体重が合う相手が<br>ジムにいない</div>
         <div class="case-desc">ジムに通っていても体重が合う練習相手がいないことはよくあります。SPARなら体重・レベル・種目で絞り込んで、本当に自分に合った相手を見つけられます。</div>
         <div class="case-quote">「いつも体重差がありすぎて…」そんなストレスをSPARが解決します。</div>
+      </div>
+    </div>
+
+    <!-- CASE 3 -->
+    <div class="case-item">
+      <div class="case-icon">🥋</div>
+      <div class="case-body">
+        <div class="case-tag">CASE 03</div>
+        <div class="case-title">チームやサークルの出欠を<br>まとめたい</div>
+        <div class="case-desc">毎回グループチャットで「来る人いますか？」と聞かなくても、練習を登録すればメンバーがSPARで回答できます。場代の割り勘も、人数に合わせて計算できます。</div>
+        <div class="case-quote">「結局、今日は何人来るの？」がひと目でわかります。</div>
       </div>
     </div>
 
